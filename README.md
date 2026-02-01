@@ -1,4 +1,4 @@
-# CSE 258 Assignment 2: Restaurant Recommendation System
+# Restaurant Recommendation System
 
 Top-K restaurant recommendation system using similarity-based collaborative filtering.
 
